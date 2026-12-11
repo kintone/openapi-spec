@@ -1,7 +1,7 @@
 openapi: 3.0.3
 info:
   title: Kintone REST API
-  version: 2026.11.26
+  version: 2026.12.12
   description: |-
     OpenAPI specification for Kintone's REST API.
 
@@ -5607,7 +5607,7 @@ paths:
                     The maximum number of records the Get Cursor API can retrieve from this cursor with one request.
                     The maximum number is 500 records. If ignored, the default number of records to be retrieved is 100.
                     To retrieve all records, repeatedly call the Get Cursor API.
-                    For more information, refer to the [Get Cursor](https://kintone.dev/en/docs/kintone/rest-api/records/get-cursor/) article.
+                    For more information, refer to the [Get Cursor](https://kintone.dev/en/id/22f3376b9638cc7d94b8ad57/) article.
                 query:
                   format: query
                   type: string
@@ -5624,7 +5624,7 @@ paths:
                   type: array
                   description: |-
                     The field codes to be included in the response when using the Get Cursor API. For more information, refer to the following document:
-                    [Get Cursor](https://kintone.dev/en/docs/kintone/rest-api/records/get-cursor/)
+                    [Get Cursor](https://kintone.dev/en/id/22f3376b9638cc7d94b8ad57/)
                     If ignored, all accessible fields in the app will be returned.
               required:
                 - app
@@ -11687,7 +11687,7 @@ paths:
                     The maximum number of records the Get Cursor API can retrieve from this cursor with one request.
                     The maximum number is 500 records. If ignored, the default number of records to be retrieved is 100.
                     To retrieve all records, repeatedly call the Get Cursor API.
-                    For more information, refer to the [Get Cursor](https://kintone.dev/en/docs/kintone/rest-api/records/get-cursor/) article.
+                    For more information, refer to the [Get Cursor](https://kintone.dev/en/id/22f3376b9638cc7d94b8ad57/) article.
                 query:
                   format: query
                   type: string
@@ -11704,7 +11704,7 @@ paths:
                   type: array
                   description: |-
                     The field codes to be included in the response when using the Get Cursor API. For more information, refer to the following document:
-                    [Get Cursor](https://kintone.dev/en/docs/kintone/rest-api/records/get-cursor/)
+                    [Get Cursor](https://kintone.dev/en/id/22f3376b9638cc7d94b8ad57/)
                     If ignored, all accessible fields in the app will be returned.
               required:
                 - app
