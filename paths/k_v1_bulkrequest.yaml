@@ -46,4 +46,4 @@
                 - results
       4XX:
         $ref: ../components/responses/Error.yaml
-    description: Runs multiple API requests sequentially to multiple Apps.
+    description: Runs multiple Kintone API requests in a single request, in the specified order.

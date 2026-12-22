@@ -1,7 +1,7 @@
 openapi: 3.0.3
 info:
   title: Kintone REST API
-  version: 2026.12.12
+  version: 2026.12.23
   description: |-
     OpenAPI specification for Kintone's REST API.
 
@@ -1340,7 +1340,7 @@ paths:
                   - results
         4XX:
           $ref: '#/components/responses/Error'
-      description: Runs multiple API requests sequentially to multiple Apps.
+      description: Runs multiple Kintone API requests in a single request, in the specified order.
       parameters:
         - name: guestSpaceId
           in: path
@@ -7907,7 +7907,7 @@ paths:
                   - results
         4XX:
           $ref: '#/components/responses/Error'
-      description: Runs multiple API requests sequentially to multiple Apps.
+      description: Runs multiple Kintone API requests in a single request, in the specified order.
   /k/v1/field/acl.json:
     get:
       operationId: getFieldAcl
